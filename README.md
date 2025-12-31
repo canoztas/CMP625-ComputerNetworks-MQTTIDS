@@ -205,29 +205,6 @@ while True:
     time.sleep(10)
 ```
 
-## Project Structure
-
-```
-CMP625-ComputerNetworks-MQTTIDS/
-│
-├── CiCIOT.ipynb              # Main analysis notebook
-├── ciciot_pcap2csv/          # Feature extraction tool
-│   ├── ciciot_pcap2csv.py    # Main extraction script
-│   └── requirements.txt      # Python dependencies
-├── gns3/                     # GNS3 project files (if available)
-│   └── topology.gns3
-├── scripts/                  # Attack and traffic generation scripts
-│   ├── benign_client.py      # Benign traffic generator
-│   ├── dos_attack.py         # DoS attack script
-│   ├── bruteforce_attack.py  # Brute force attack script
-│   └── poison_attack.py      # Retained message poisoning
-├── data/                     # Dataset (if included)
-│   ├── mqtt_benign.pcapng
-│   ├── attack_dos.pcapng
-│   ├── attack_bruteforce.pcapng
-│   └── attack_poison.pcapng
-└── README.md                 # This file
-```
 
 ## Results
 
